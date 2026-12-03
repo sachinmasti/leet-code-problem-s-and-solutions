@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sachinmasti/leet-code-problem-s-and-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sachinmasti/leet-code-problem-s-and-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/sachinmasti/leet-code-problem-s-and-solutions/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/sachinmasti/leet-code-problem-s-and-solutions/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/sachinmasti/leet-code-problem-s-and-solutions/tree/master/0283-move-zeroes) |
 | [0643-maximum-average-subarray-i](https://github.com/sachinmasti/leet-code-problem-s-and-solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0977-squares-of-a-sorted-array](https://github.com/sachinmasti/leet-code-problem-s-and-solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0001-two-sum](https://github.com/sachinmasti/leet-code-problem-s-and-solutions/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/sachinmasti/leet-code-problem-s-and-solutions/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/sachinmasti/leet-code-problem-s-and-solutions/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/sachinmasti/leet-code-problem-s-and-solutions/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/sachinmasti/leet-code-problem-s-and-solutions/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/sachinmasti/leet-code-problem-s-and-solutions/tree/master/0383-ransom-note) |
 ## Sorting
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Sliding Window
 |  |
 | ------- |
+| [0219-contains-duplicate-ii](https://github.com/sachinmasti/leet-code-problem-s-and-solutions/tree/master/0219-contains-duplicate-ii) |
 | [0643-maximum-average-subarray-i](https://github.com/sachinmasti/leet-code-problem-s-and-solutions/tree/master/0643-maximum-average-subarray-i) |
 ## Stack
 |  |
