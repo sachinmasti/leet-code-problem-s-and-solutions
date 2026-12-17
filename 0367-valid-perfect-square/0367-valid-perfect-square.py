@@ -9,7 +9,7 @@ class Solution:
             if square == num:
                 return True
             elif square > num:
-                right = mid - 1
+                right = (mid + num // mid) // 2
             else:
                 left = mid + 1
         return False
